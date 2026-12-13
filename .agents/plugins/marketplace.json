@@ -1,0 +1,20 @@
+{
+  "name": "clonamic-korean",
+  "interface": {
+    "displayName": "Clonamic Korean"
+  },
+  "plugins": [
+    {
+      "name": "clonamic-korean",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Writing"
+    }
+  ]
+}

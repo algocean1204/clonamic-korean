@@ -6,15 +6,15 @@
 
 이 저장소는 v2(플러그인 버전 4.0.0)부터의 개발 자리다. 답을 일곱 단계로 쓰고 고치는 스킬로, `SKILL.md` 하나와 참고 파일 여덟 개이고 코드는 없다.
 
-- 아래 설치 명령을 쓰면 이 저장소의 판이 깔린다. `clonamic/plugin` 마켓플레이스가 이 저장소를 가리킨다.
-- 옛 판 v1(3.9.0)은 `/clonamic-korean` 명령으로 문서를 다듬는 도구였다. 더 고치지 않으며, v1과 v2를 처음 공개한 기록은 [clonamic/plugin의 clonamic-korean 폴더](https://github.com/clonamic/plugin/tree/main/clonamic-korean)에 그대로 남아 있다.
+- 아래 설치 명령을 쓰면 이 저장소의 판이 깔린다. 저장소 루트가 Claude Code와 Codex의 마켓플레이스다.
+- 옛 판 v1(3.9.0)은 `/clonamic-korean` 명령으로 문서를 다듬는 도구였다. 더 고치지 않는다.
 
 ## 사용법
 
 ### 설치
 
-- Claude Code: `/plugin marketplace add clonamic/plugin` 후 `/plugin install clonamic-korean@clonamic`
-- Codex: `codex plugin marketplace add clonamic/plugin` 후 `codex plugin add clonamic-korean@clonamic`
+- Claude Code: `/plugin marketplace add algocean1204/clonamic-korean` 후 `/plugin install clonamic-korean@clonamic-korean`
+- Codex: `codex plugin marketplace add algocean1204/clonamic-korean` 후 `codex plugin add clonamic-korean@clonamic-korean`
 - Antigravity: `git clone --depth 1 https://github.com/algocean1204/clonamic-korean /tmp/clonamic-korean && agy plugin install /tmp/clonamic-korean`
 
 ### 쓰는 법

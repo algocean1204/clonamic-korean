@@ -1,0 +1,14 @@
+{
+  "name": "clonamic-korean",
+  "owner": {
+    "name": "Clonamic"
+  },
+  "plugins": [
+    {
+      "name": "clonamic-korean",
+      "source": "./",
+      "version": "4.0.0",
+      "description": "Answer and write in natural Korean. A seven-step skill, built from an analysis of over 260,000 Korean sentences, that removes translationese and AI-sounding phrasing while keeping facts, numbers, names, and code fixed. Runs on any Korean answer or Korean writing."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "description": "세션을 시작할 때 한국어 쓰기의 핵심과 사용자가 정한 말을 알려 준다",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/skills/clonamic-korean/scripts/kor.py\" session 2>/dev/null || cat \"${CLAUDE_PLUGIN_ROOT}/rules/always.md\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

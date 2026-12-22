@@ -1,7 +1,7 @@
 {
   "name": "clonamic-korean",
-  "version": "4.0.0",
-  "description": "Answer and write in natural Korean. A seven-step skill, built from an analysis of over 260,000 Korean sentences, that removes translationese and AI-sounding phrasing while keeping facts, numbers, names, and code fixed. Runs on any Korean answer or Korean writing.",
+  "version": "5.0.0",
+  "description": "Korean that reads as if a Korean wrote it: answers, reports, documents, translation, rewriting, proofreading and UI text. Playbooks pick the order for each job, fresh-context editors rewrite the draft, and small offline scripts check facts, spelling, length and terms.",
   "license": "MIT",
   "author": {
     "name": "Clonamic"
@@ -9,9 +9,10 @@
   "keywords": [
     "korean",
     "writing",
-    "natural",
-    "translationese",
-    "prose"
+    "translation",
+    "proofreading",
+    "humanizer",
+    "translationese"
   ],
   "repository": "https://github.com/algocean1204/clonamic-korean"
 }

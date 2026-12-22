@@ -1,0 +1,28 @@
+{
+  "description": "Claude Code에만 있는 훅. 작은 모델이 순서를 건너뛰지 않도록, 스킬을 열거나 되읽기를 마친 직후에 다음 할 일을 짚어 준다",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Skill",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/skills/clonamic-korean/scripts/kor.py\" after-tool 2>/dev/null || true",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/skills/clonamic-korean/scripts/kor.py\" after-tool 2>/dev/null || true",
+            "timeout": 10,
+            "if": "Bash(python3 * read *)"
+          }
+        ]
+      }
+    ]
+  }
+}
